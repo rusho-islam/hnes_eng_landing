@@ -25,10 +25,10 @@ const steps = [
 
 export default function HowItWorks() {
   return (
-    <section className="bg-navy-950 py-20 lg:py-24">
+    <section className="bg-brand-950 py-20 lg:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
-          <p className="text-sm font-semibold uppercase tracking-widest text-amber-accent">How It Works</p>
+          <p className="text-sm font-semibold uppercase tracking-widest text-gold-400">How It Works</p>
           <h2 className="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">
             Your permit roadmap, start to approval.
           </h2>
@@ -36,13 +36,13 @@ export default function HowItWorks() {
 
         <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
           {steps.map(({ icon: Icon, title, desc }, i) => (
-            <div key={title} className="relative rounded-2xl border border-white/10 bg-navy-900/60 p-6">
+            <div key={title} className="relative rounded-2xl border border-white/10 bg-brand-900/60 p-6">
               <span className="absolute right-5 top-5 text-4xl font-bold text-white/10">{String(i + 1).padStart(2, '0')}</span>
-              <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-amber-accent/15 text-amber-accent">
+              <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-gold-400/15 text-gold-400">
                 <Icon className="h-6 w-6" />
               </span>
               <h3 className="mt-5 text-base font-semibold leading-snug text-white">{title}</h3>
-              <p className="mt-2.5 text-sm leading-relaxed text-navy-200">{desc}</p>
+              <p className="mt-2.5 text-sm leading-relaxed text-brand-200">{desc}</p>
             </div>
           ))}
         </div>

@@ -54,39 +54,39 @@ export default function Reviews() {
         <div className="mx-auto max-w-3xl text-center">
           <div className="flex items-center justify-center gap-1.5">
             {[...Array(5)].map((_, i) => (
-              <Star key={i} className="h-5 w-5 fill-amber-accent text-amber-accent" />
+              <Star key={i} className="h-5 w-5 fill-gold-500 text-gold-500" />
             ))}
             <span className="ml-2 text-sm font-semibold text-navy-950">5.0 on HomeStars &amp; Google</span>
           </div>
-          <h2 className="mt-4 text-3xl font-bold tracking-tight text-navy-950 sm:text-4xl">
+          <h2 className="mt-4 text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">
             Verified reviews from approved projects.
           </h2>
 
           <div
-            className="relative mt-10 rounded-2xl border border-slate-200 bg-slate-50 p-8 shadow-sm sm:p-10"
+            className="relative mt-10 rounded-2xl border border-sand-200 bg-sand-50 p-8 shadow-sm sm:p-10"
             onMouseEnter={() => setPaused(true)}
             onMouseLeave={() => setPaused(false)}
           >
-            <span className="inline-block rounded-full bg-emerald-100 px-3 py-1 text-xs font-semibold text-emerald-800">
+            <span className="inline-block rounded-full bg-success-100 px-3 py-1 text-xs font-semibold text-success-700">
               {review.win}
             </span>
-            <blockquote className="mt-4 min-h-[120px] text-base leading-relaxed text-navy-900 sm:text-lg">
+            <blockquote className="mt-4 min-h-[120px] text-base leading-relaxed text-ink-900 sm:text-lg">
               “{review.text}”
             </blockquote>
-            <p className="mt-5 text-sm font-semibold text-navy-950">{review.author}</p>
+            <p className="mt-5 text-sm font-semibold text-ink-900">{review.author}</p>
             <p className="text-xs text-slate-500">{review.source}</p>
 
             <button
               onClick={prev}
               aria-label="Previous review"
-              className="absolute -left-3 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-slate-200 bg-white text-navy-700 shadow-md transition-all hover:bg-navy-900 hover:text-white sm:-left-5"
+              className="absolute -left-3 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-sand-200 bg-white text-brand-800 shadow-md transition-all hover:bg-brand-800 hover:text-white sm:-left-5"
             >
               <ChevronLeft className="h-5 w-5" />
             </button>
             <button
               onClick={next}
               aria-label="Next review"
-              className="absolute -right-3 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-slate-200 bg-white text-navy-700 shadow-md transition-all hover:bg-navy-900 hover:text-white sm:-right-5"
+              className="absolute -right-3 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-sand-200 bg-white text-brand-800 shadow-md transition-all hover:bg-brand-800 hover:text-white sm:-right-5"
             >
               <ChevronRight className="h-5 w-5" />
             </button>
@@ -98,7 +98,7 @@ export default function Reviews() {
                 key={i}
                 onClick={() => setIndex(i)}
                 aria-label={`Go to review ${i + 1}`}
-                className={`h-2 rounded-full transition-all ${i === index ? 'w-6 bg-amber-accent' : 'w-2 bg-slate-300 hover:bg-slate-400'}`}
+                className={`h-2 rounded-full transition-all ${i === index ? 'w-6 bg-gold-500' : 'w-2 bg-sand-300 hover:bg-sand-200'}`}
               />
             ))}
           </div>

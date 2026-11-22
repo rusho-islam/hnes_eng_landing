@@ -38,14 +38,14 @@ export default function Portfolio() {
     setFlipped((f) => f.map((v, j) => (j === i ? !v : v)))
 
   return (
-    <section id="projects" className="bg-slate-50 py-20 lg:py-24">
+    <section id="projects" className="bg-white py-20 lg:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
-          <p className="text-sm font-semibold uppercase tracking-widest text-amber-accent-dark">Permit to Reality</p>
-          <h2 className="mt-3 text-3xl font-bold tracking-tight text-navy-950 sm:text-4xl">
+          <p className="text-sm font-semibold uppercase tracking-widest text-gold-600">Permit to Reality</p>
+          <h2 className="mt-3 text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">
             From stamped drawing to finished space.
           </h2>
-          <p className="mt-4 text-base leading-relaxed text-slate-600">
+          <p className="mt-4 text-base leading-relaxed text-ink-500">
             Real HNS projects—click any card to flip between the permit drawing and the completed build.
           </p>
         </div>
@@ -69,18 +69,18 @@ export default function Portfolio() {
                   alt={p.photoAlt}
                   className={`absolute inset-0 h-full w-full object-cover transition-all duration-500 ${flipped[i] ? 'scale-100 opacity-100' : 'scale-105 opacity-0'}`}
                 />
-                <span className="absolute left-3 top-3 rounded-full bg-navy-950/80 px-3 py-1 text-[11px] font-semibold text-white backdrop-blur">
+                <span className="absolute left-3 top-3 rounded-full bg-brand-950/80 px-3 py-1 text-[11px] font-semibold text-white backdrop-blur">
                   {flipped[i] ? 'Built Result' : 'Permit Drawing'}
                 </span>
               </div>
               <div className="mt-4 flex items-center justify-between gap-3 px-1">
                 <div>
-                  <h3 className="text-base font-semibold text-navy-950">{p.title}</h3>
-                  <p className="mt-1 flex items-center gap-1 text-xs text-slate-500">
+                  <h3 className="text-base font-semibold text-ink-900">{p.title}</h3>
+                  <p className="mt-1 flex items-center gap-1 text-xs text-ink-500">
                     <MapPin className="h-3.5 w-3.5" /> {p.city}
                   </p>
                 </div>
-                <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-emerald-100 px-3 py-1 text-[11px] font-semibold text-emerald-800">
+                <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-success-100 px-3 py-1 text-[11px] font-semibold text-success-700">
                   <Clock className="h-3 w-3" /> {p.timeline}
                 </span>
               </div>
@@ -90,9 +90,8 @@ export default function Portfolio() {
 
         <div className="mt-10">
           <a
-            href="#quote"
-            onClick={() => document.getElementById('quote')?.scrollIntoView({ behavior: 'smooth' })}
-            className="inline-flex items-center gap-2 text-sm font-semibold text-amber-accent-dark hover:text-navy-900"
+            href="#instant-quote"
+            className="inline-flex items-center gap-2 text-sm font-semibold text-gold-600 hover:text-brand-800"
           >
             Start your project <ArrowRight className="h-4 w-4" />
           </a>
