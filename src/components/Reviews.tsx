@@ -3,25 +3,25 @@ import { Star, ChevronLeft, ChevronRight } from 'lucide-react'
 
 const reviews = [
   {
-    text: 'HNS had our legal basement apartment approved by the City of Brampton on the first submission. The whole process, from measurements to stamped drawings, took under three weeks.',
+    text: 'AUVRA had our legal basement apartment approved by the City of Brampton on the first submission. The whole process, from measurements to final drawings, took under three weeks.',
     author: 'Gurpreet S.',
     source: 'HomeStars · Brampton',
     win: 'Approved on first submission',
   },
   {
-    text: 'Needed a fast structural beam calculation for a kitchen wall removal before our contractor\u2019s schedule filled up. Drawings were stamped and in our hands in five business days.',
+    text: 'Needed fast permit drawings for a kitchen wall removal before our contractor\u2019s schedule filled up. Everything was ready and in our hands in five business days.',
     author: 'Melissa T.',
     source: 'Google Reviews · Mississauga',
     win: 'Fast beam calculation',
   },
   {
-    text: 'As a general contractor, I\u2019ve used HNS on eight projects now. Their 5–7 day turnaround on permit sets is the reason my jobs never stall waiting on engineering.',
+    text: 'As a general contractor, I\u2019ve used AUVRA on eight projects now. Their 5–7 day turnaround on permit sets is the reason my jobs never stall waiting on drawings.',
     author: 'Dan R.',
     source: 'Google Reviews · Toronto',
     win: 'Reliable B2B partner',
   },
   {
-    text: 'We were terrified of a stop-work order on our duplex conversion. HNS mapped out every OBC requirement, handled the application, and the city approved it without a single revision.',
+    text: 'We were terrified of a stop-work order on our duplex conversion. AUVRA mapped out every OBC requirement, handled the application, and the city approved it without a single revision.',
     author: 'Aisha K.',
     source: 'HomeStars · Mississauga',
     win: 'No revisions requested',

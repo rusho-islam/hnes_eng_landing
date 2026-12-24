@@ -17,7 +17,7 @@ export default function ServiceAreas() {
           <div className="max-w-xl">
             <p className="text-sm font-semibold uppercase tracking-widest text-gold-600">Service Areas</p>
             <h2 className="mt-3 text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">
-              Local engineers, local bylaw expertise.
+              Local experts, local bylaw knowledge.
             </h2>
           </div>
           <p className="max-w-sm text-sm leading-relaxed text-ink-500">

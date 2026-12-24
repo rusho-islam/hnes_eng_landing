@@ -1,4 +1,4 @@
-import { SearchCheck, Ruler, Stamp, Landmark } from 'lucide-react'
+import { SearchCheck, Ruler, DraftingCompass, Landmark } from 'lucide-react'
 
 const steps = [
   {
@@ -12,9 +12,9 @@ const steps = [
     desc: 'Precise as-built measurements and a 3D design so you can see your space before drawings are finalized.',
   },
   {
-    icon: Stamp,
-    title: 'P.Eng. Stamped Architectural & Structural Set',
-    desc: 'Complete, OBC-compliant drawing sets stamped by a Professional Engineers Ontario licensed engineer.',
+    icon: DraftingCompass,
+    title: 'Permit-Ready Architectural & Structural Set',
+    desc: 'Complete, OBC-compliant drawing sets prepared for submission, with structural details coordinated by our design team where your project requires them.',
   },
   {
     icon: Landmark,

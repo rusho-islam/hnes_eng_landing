@@ -29,8 +29,8 @@ export default function App() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col items-center justify-between gap-6 text-center sm:flex-row sm:text-left">
             <div>
-              <p className="text-base font-bold text-white">HNS Engineering Inc.</p>
-              <p className="mt-1 text-xs text-brand-200">Architectural · Interior Design · Structural Engineering · PEO Certified (P.Eng.)</p>
+              <p className="text-base font-bold text-white">AUVRA Design & Permits Inc.</p>
+              <p className="mt-1 text-xs text-brand-200">Architectural Design · Interior Design · Permit Services · Serving the GTA</p>
             </div>
             <div className="flex flex-col items-center gap-2 sm:items-end">
               <a href="tel:+14376961284" className="text-sm font-semibold text-white hover:text-brand-200">437-696-1284</a>
@@ -38,7 +38,7 @@ export default function App() {
             </div>
           </div>
           <p className="mt-8 border-t border-white/10 pt-6 text-center text-xs text-brand-300">
-            © {new Date().getFullYear()} HNS Engineering Inc. All rights reserved.
+            © {new Date().getFullYear()} AUVRA Design & Permits Inc. All rights reserved.
           </p>
         </div>
       </footer>

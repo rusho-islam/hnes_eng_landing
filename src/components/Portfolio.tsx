@@ -14,7 +14,7 @@ const projects = [
   {
     title: 'Load-Bearing Wall Removal',
     city: 'Mississauga, ON',
-    timeline: 'Stamped in 6 business days',
+    timeline: 'Drawings in 6 business days',
     plan: '/portfolio-wallremoval-plan.webp',
     photo: '/portfolio-wallremoval-photo.webp',
     planAlt: 'Structural drawing showing steel beam design for wall removal in Mississauga',
@@ -43,10 +43,10 @@ export default function Portfolio() {
         <div className="max-w-2xl">
           <p className="text-sm font-semibold uppercase tracking-widest text-gold-600">Permit to Reality</p>
           <h2 className="mt-3 text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">
-            From stamped drawing to finished space.
+            From permit drawing to finished space.
           </h2>
           <p className="mt-4 text-base leading-relaxed text-ink-500">
-            Real HNS projects—click any card to flip between the permit drawing and the completed build.
+            Real AUVRA projects—click any card to flip between the permit drawing and the completed build.
           </p>
         </div>
 

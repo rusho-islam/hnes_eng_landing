@@ -3,8 +3,8 @@ import { Menu, X, Phone, FileText, ChevronDown, Building2, TreePine, Paintbrush,
 
 const services = [
   { icon: Layers, label: 'Legal Basement Permits', desc: 'Second dwelling unit permits & egress compliance' },
-  { icon: Ruler, label: 'Load-Bearing Wall Removal', desc: 'Beam calculations & P.Eng. stamped letters' },
-  { icon: Home, label: 'Additions & Custom Homes', desc: 'Full architectural & structural permit sets' },
+  { icon: Ruler, label: 'Load-Bearing Wall Removal', desc: 'Wall removal drawings & permit support' },
+  { icon: Home, label: 'Additions & Custom Homes', desc: 'Full architectural & permit drawing sets' },
   { icon: TreePine, label: 'Garden Suites & Laneway Homes', desc: 'Detached unit design & zoning approvals' },
   { icon: Paintbrush, label: 'Interior Design & Space Planning', desc: 'Layouts, finishes & 3D visualization' },
   { icon: Store, label: 'Commercial Fit-Outs & Change of Use', desc: 'Occupancy changes & retail build-outs' },
@@ -36,8 +36,8 @@ export default function Header() {
               <Building2 className="h-5 w-5" />
             </span>
             <span className="leading-tight">
-              <span className="block text-base font-bold tracking-tight text-white">HNS Engineering</span>
-              <span className="block text-[10px] font-medium uppercase tracking-[0.18em] text-brand-200">Inc. · P.Eng. Certified</span>
+              <span className="block text-base font-bold tracking-tight text-white">AUVRA Design & Permits</span>
+              <span className="block text-[10px] font-medium uppercase tracking-[0.18em] text-brand-200">Inc. · Architectural & Permit Services</span>
             </span>
           </a>
 

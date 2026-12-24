@@ -9,7 +9,7 @@ const benefits = [
   {
     icon: FileBadge,
     title: 'White-Label Drawing Sets',
-    desc: 'Interior designers can deliver P.Eng.-stamped sets under their own brand.',
+    desc: 'Interior designers can deliver permit-ready sets under their own brand.',
   },
   {
     icon: PhoneCall,
@@ -29,7 +29,7 @@ export default function PartnerBanner() {
                 <Handshake className="h-3.5 w-3.5" /> For General Contractors, Realtors &amp; Interior Designers
               </p>
               <h2 className="mt-5 text-2xl font-bold tracking-tight text-white sm:text-3xl">
-                Need a P.Eng. backend that never stalls your projects?
+                Need a fast, reliable permit-drawing backend that never stalls your projects?
               </h2>
               <p className="mt-3 max-w-xl text-sm leading-relaxed text-brand-100 sm:text-base">
                 Join our partner program for priority turnaround, co-branded drawing sets, and

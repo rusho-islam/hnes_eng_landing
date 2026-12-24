@@ -2,16 +2,16 @@ import { useEffect, useState } from 'react'
 import { BadgeCheck, Star, ShieldCheck, Timer, ArrowRight, ChevronDown } from 'lucide-react'
 
 const slides = [
-  { src: '/hero-home-2.webp', alt: 'Modern custom home in the GTA at twilight designed by HNS Engineering' },
+  { src: '/hero-home-2.webp', alt: 'Modern custom home in the GTA at twilight designed by AUVRA Design & Permits' },
   { src: '/gallery-addition-exterior.webp', alt: 'Two-storey home addition with matching brick facade in Toronto' },
   { src: '/gallery-open-concept.webp', alt: 'Open-concept main floor after load-bearing wall removal in Mississauga' },
   { src: '/gallery-custom-home.webp', alt: 'New custom home with modern farmhouse exterior in Caledon' },
 ]
 
 const trustItems = [
-  { icon: BadgeCheck, label: 'PEO Licensed (P.Eng.)' },
+  { icon: BadgeCheck, label: 'City-Approved Permit Drawings' },
   { icon: Star, label: '5.0 ★ HomeStars & Google Rated' },
-  { icon: ShieldCheck, label: '100% Permit Approval Guarantee' },
+  { icon: ShieldCheck, label: 'Permit Approval Support Guarantee' },
   { icon: Timer, label: '5–7 Day Turnaround Available' },
 ]
 
@@ -50,14 +50,14 @@ export default function Hero() {
             style={{ animationDelay: '150ms' }}
           >
             <BadgeCheck className="h-4 w-4 text-gold-400" />
-            PEO-Certified Professional Engineers (P.Eng.) · Serving Brampton, Mississauga &amp; GTA
+            Experienced Architectural & Permit Design Team · Serving Brampton, Mississauga &amp; GTA
           </p>
 
           <h1
             className="hero-reveal mt-6 text-4xl font-bold leading-[1.15] tracking-tight text-white sm:text-5xl lg:text-[3.4rem]"
             style={{ animationDelay: '320ms' }}
           >
-            Fast, City-Approved Architectural &amp; Structural Permit Drawings Across the GTA.
+            Fast, City-Approved Architectural Permit Drawings Across the GTA.
           </h1>
 
           <p
@@ -65,7 +65,7 @@ export default function Hero() {
             style={{ animationDelay: '500ms' }}
           >
             From legal basement suites and load-bearing wall removals to custom homes and interior
-            layouts—we deliver OBC-compliant, P.Eng.-stamped drawings without municipal delays.
+            layouts—we deliver OBC-compliant, permit-ready drawings without municipal delays.
           </p>
 
           <div className="hero-reveal mt-8 flex flex-col gap-3 sm:flex-row" style={{ animationDelay: '680ms' }}>

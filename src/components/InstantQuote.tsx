@@ -110,17 +110,17 @@ export default function InstantQuote() {
           <div className="lg:sticky lg:top-24">
             <p className="text-sm font-semibold uppercase tracking-widest text-gold-400">Instant Quote</p>
             <h2 className="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">
-              Get an instant price range—and a real engineer\u2019s confirmation.
+              Get an instant price range—and a fast written confirmation.
             </h2>
             <p className="mt-4 max-w-md text-base leading-relaxed text-brand-100">
               Answer three questions to see your price range right away. Leave your contact info
-              and a licensed engineer will confirm the number within one business day.
+              and our design team will confirm the number within one business day.
             </p>
             <div className="mt-8 space-y-4">
               {[
                 'Instant price range before you even hit send',
                 'Free feasibility check against your city\u2019s zoning rules',
-                'Written confirmation from a PEO-licensed P.Eng.',
+                'Written confirmation reviewed by our senior design team',
                 'No obligation, no pressure, no spam',
               ].map((point) => (
                 <div key={point} className="flex items-start gap-3">
@@ -157,7 +157,7 @@ export default function InstantQuote() {
                   <p className="mt-2 text-sm text-ink-700"><strong>Timeline:</strong> {estimate?.timeline}</p>
                 </div>
                 <p className="mt-6 max-w-sm text-sm leading-relaxed text-ink-500">
-                  A licensed engineer is reviewing your project now and will call or email you
+                  Our senior design team is reviewing your project now and will call or email you
                   within 1 business day to confirm feasibility and lock in your number.
                 </p>
                 <a href="tel:+14376961284" className="mt-8 inline-flex items-center gap-2 rounded-xl bg-brand-800 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-brand-700">
@@ -239,7 +239,7 @@ export default function InstantQuote() {
                     <p className="mt-1.5 text-2xl font-bold text-brand-900">{estimate.price}</p>
                     <p className="mt-1.5 text-xs leading-relaxed text-brand-700">{estimate.timeline}</p>
                     <p className="mt-3 border-t border-brand-200 pt-3 text-[11px] text-ink-500">
-                      Indicative range only—confirmed free of charge by a licensed engineer.
+                      Indicative range only—confirmed free of charge by our design team.
                     </p>
                   </div>
                 )}

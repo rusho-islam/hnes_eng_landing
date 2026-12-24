@@ -10,13 +10,13 @@ const services = [
   {
     icon: Ruler,
     title: 'Load-Bearing Wall Removal',
-    outcome: 'Open up your main floor with engineered beam design.',
-    timeline: 'Stamped letter in 5–7 business days',
+    outcome: 'Open up your main floor with a safe, permit-ready beam design.',
+    timeline: 'Permit letter in 5–7 business days',
   },
   {
     icon: Home,
     title: 'Home Additions & Custom Homes',
-    outcome: 'Full architectural and structural permit sets, ready to build.',
+    outcome: 'Full architectural permit sets, coordinated and ready to build.',
     timeline: 'Drawings in 10–15 business days',
   },
   {
@@ -49,8 +49,8 @@ export default function Services() {
             Every permit drawing you need, under one roof.
           </h2>
           <p className="mt-4 text-base leading-relaxed text-ink-500">
-            One team for architecture, interior design, and structural engineering—stamped by a
-            PEO-certified P.Eng. and built for first-time city approval.
+            One team for architecture, interior design, and permit coordination—drawing sets built
+            for first-time city approval, with structural sign-off coordinated when required.
           </p>
         </div>
 
